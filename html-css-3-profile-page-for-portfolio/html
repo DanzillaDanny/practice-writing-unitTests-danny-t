@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danny Thacker | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Danny Thacker</h1>
+    <p> Writes quiet code, loud songs, and dances awkwardly.</p>
+  </header>
+
+  <!-- Profile Section -->
+  <section id="about">
+    <img src=>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+      Hey! I’m Danny, I'm a musician turned programmer. I play guitar, write, and sing a in a St. Louis pop-punk band called Number One Sons.
+      I like mixing creativity with my code. It keeps me entertained. I love solving problems, breaking them again, and then pretending that 
+      was part of the plan all along.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+<section id="skills">
+  <h2>Skills!</h2>
+  <table border="1">
+    <tr>
+      <th>Skill</th>
+      <th>Proficiency</th>
+    </tr>
+    <tr>
+      <td>JavaScript</td>
+      <td>Intermediate</td>
+    </tr>
+    <tr>
+      <td>Creative Problem-Solving</td>
+      <td>Advanced</td>
+    </tr>
+    <tr>
+      <td>Playing Guitar</td>
+      <td>Expert</td>
+    </tr>
+  </table>
+</section>
+
+  <section id="contact">
+  <h2>Contact Me</h2>
+  <form action="#" method="post">
+    <label for="name">Name: Danny Thacker
+    </label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email: thenumberonesonsband@gmail.com</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Danny Thacker</p>
+    <p>
+      <a href="https://github.com/DanzillaDanny" target="_blank">GitHub</a> | 
+      <a href="https://open.spotify.com/artist/0SiQWrGc70i6BGu5Nztx9D" target="_blank">Number One Sons</a>
+    </p>
+  </footer>
+
+</body>
+</html>
