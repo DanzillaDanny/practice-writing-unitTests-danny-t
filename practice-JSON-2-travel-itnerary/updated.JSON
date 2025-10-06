@@ -1,0 +1,54 @@
+const itinerary = {
+  "tripName": "National Parks Adventure 2025",
+  "travelers": [
+    {
+      "name": "Kumar",
+      "contact": {
+        "email": "Kumar.Gangadharan@google.com",
+        "phone": "+1-555-987-6543"
+      }
+    },
+    {
+      "name": "Sathish",
+      "contact": {
+        "email": "Sathish@yahoo.com",
+        "phone": "+1-555-987-5487"
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "location": "Yellowstone National Park",
+      "arrivalDate": "2025-11-10",
+      "departureDate": "2025-11-15",
+      "transportation": { "mode": "Car", "cost": 120.00 },
+      "activities": [
+        { "title": "Wildlife Safari Tour", "time": "6:00 AM" },
+        { "title": "Old Faithful Geyser Visit", "time": "10:00 AM" }
+      ]
+    },
+    {
+      "location": "Grand Teton National Park",
+      "arrivalDate": "2025-11-16",
+      "departureDate": "2025-11-21",
+      "transportation": { "mode": "Shuttle", "cost": 85.00 },
+      "activities": [
+        { "title": "Scenic Drive through Teton Range", "time": "2:00 PM" },
+        { "title": "Jenny Lake Hiking", "time": "9:30 AM" }
+      ]
+    }
+  ]
+};
+    {
+      "location": "Glacier National Park",
+      "arrivalDate": "2025-11-22",
+      "departureDate": "2025-11-26",
+      "transportation": { "mode": "Flight", "cost": 260.00 },
+      "activities": [
+        { "title": "Going-to-the-Sun Road Overlook", "time": "11:00 AM" },
+        { "title": "Lake McDonald Sunset Walk", "time": "5:15 PM" }
+      ]
+    }
+  ]
+}
+
